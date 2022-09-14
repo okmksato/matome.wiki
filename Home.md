@@ -1,6 +1,8 @@
 # 泉南市議会定例会での添田詩織議員の一般質問に対し、謝罪及び、反省を求める決議について
 http://gikai.city.sennan.osaka.jp/26752
 
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">決議は地方自治法に定める実質的懲罰に該当するのに必要な手続きを取っておらず違法<br>↑<br>添田市議はこのような事から議会だよりの差し止め請求しているようです。<br>要するに必要なプロセス(順序)を踏んでいないものは出すなと主張しているという事です。ご理解頂けましたか？ <a href="https://t.co/byNSHux0ma">pic.twitter.com/byNSHux0ma</a></p>&mdash; 太施行官 (@YOME0930) <a href="https://twitter.com/YOME0930/status/1569843670249242625?ref_src=twsrc%5Etfw">September 14, 2022</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+
 地方議員の懲罰に関しては
 
 地方自治法、第百三十四条、第百三十五条に定められています  
