@@ -3,7 +3,7 @@ http://gikai.city.sennan.osaka.jp/26752
 
 地方議員の懲罰に関しては
 
-地方自治法、第百三十四条、第百三十五条に定められています
+地方自治法、第百三十四条、第百三十五条に定められています  
 https://elaws.e-gov.go.jp/document?lawid=322AC0000000067#Mp-Pa_2-Ch_6-Se_10
 
 >第十節　懲罰
